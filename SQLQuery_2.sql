@@ -1,0 +1,7 @@
+--------Calculate the total revenue generated from pizza sales
+
+select 
+round(sum(order_details.quantity * pizzas.price),2) as Revenue
+FROM
+order_details join pizzas
+on order_details.pizza_id = pizzas.pizza_id
